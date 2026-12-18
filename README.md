@@ -25,8 +25,11 @@ Os exercícios estão organizados de acordo com os conteúdos estudados no curso
 
 ## 🔍 Soluções
 
-Dos oito exercícios realizados até o momento:
-- em dois exercícios, utilizei a solução apresentada pelo professor; 
+Dos nove exercícios realizados até o momento:
+- em três deles, utilizei a solução apresentada pelo professor:\
+  - **Fundamentos da sintaxe:** exercício 1\
+  - **Estruturas de controle:** exercício 4\
+  - **Abstração com Classes e Encapsulamento:** exercício 3
 - nos outros seis exercícios, desenvolvi as soluções a partir de orientações e explicações recebidas durante meus estudos, sendo responsável pela aplicação dessas orientações e pela implementação dos códigos.
 
 
